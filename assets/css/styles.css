@@ -1664,6 +1664,130 @@ html.no-js .hero {
   font-size: clamp(2rem, 4vw, 3.15rem);
   letter-spacing: -0.03em;
 }
+/* 11. Resume
+   ========================================================================== */
+
+.resume__intro {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+  margin-bottom: 2.5rem;
+  padding: clamp(1.5rem, 4vw, 2.5rem);
+  border: 1px solid var(--line);
+  background: var(--paper);
+}
+
+.resume__intro .mono {
+  color: var(--accent);
+  font-size: 0.65rem;
+  letter-spacing: 0.14em;
+}
+
+.resume__intro h3 {
+  margin-top: 0.7rem;
+  font-family: var(--serif);
+  font-size: clamp(1.7rem, 3vw, 2.5rem);
+  font-weight: 400;
+  line-height: 1.1;
+}
+
+.resume__intro p {
+  max-width: 48ch;
+  margin-top: 0.65rem;
+  color: var(--muted);
+  font-size: 0.9rem;
+  line-height: 1.7;
+}
+
+.resume__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.resume__frame {
+  overflow: hidden;
+  border: 1px solid var(--line-strong);
+  background: var(--paper);
+  box-shadow: 0 20px 55px rgba(20, 21, 17, 0.08);
+  scroll-margin-top: 6rem;
+}
+
+.resume__frame-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1rem 1.25rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.resume__frame-top .mono {
+  color: var(--muted);
+  font-size: 0.62rem;
+  letter-spacing: 0.12em;
+}
+
+.resume__viewer {
+  display: block;
+  width: 100%;
+  height: 850px;
+  border: 0;
+  background: var(--paper-2);
+}
+
+.resume__fallback {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+  padding: 1rem 1.25rem;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 0.8rem;
+}
+
+.resume__fallback a {
+  color: var(--accent);
+  font-weight: 600;
+}
+
+/* Resume responsive layout */
+@media (max-width: 760px) {
+  .resume__intro {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .resume__actions {
+    width: 100%;
+  }
+
+  .resume__actions .btn {
+    flex: 1;
+    justify-content: center;
+  }
+
+  .resume__viewer {
+    height: 650px;
+  }
+}
+
+@media (max-width: 560px) {
+  .resume__actions {
+    flex-direction: column;
+  }
+
+  .resume__actions .btn {
+    width: 100%;
+  }
+
+  .resume__viewer {
+    height: 550px;
+  }
+}
 
 /* 11. Journey
    ========================================================================== */
