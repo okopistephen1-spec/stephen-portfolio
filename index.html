@@ -1,0 +1,599 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Stephen — Developer &amp; Builder</title>
+  <meta name="description" content="Stephen is a developer building thoughtful, practical software with Python, Flask and JavaScript. Explore selected projects, skills and get in touch." />
+  <meta name="color-scheme" content="light" />
+  <meta name="theme-color" content="#F5F2EA" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Stephen — Developer &amp; Builder" />
+  <meta property="og:description" content="Thoughtful, practical software built with Python, Flask and JavaScript." />
+  <meta property="og:locale" content="en" />
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23141511'/%3E%3Ctext x='32' y='46' font-family='Georgia,serif' font-size='40' fill='%23F5F2EA' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="assets/css/styles.css" />
+  <script>document.documentElement.classList.remove('no-js');document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="scroll-progress" data-progress aria-hidden="true"></div>
+
+  <!-- ============ Header ============ -->
+  <header class="site-header" data-header>
+    <div class="shell header__inner">
+      <a class="brand" href="#top" aria-label="Stephen — back to top">
+        <span class="brand__mark" aria-hidden="true">S</span>
+        <span class="brand__text">Stephen<span class="brand__dot">.</span></span>
+      </a>
+
+      <nav class="nav" aria-label="Primary">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="#about">About</a></li>
+          <li><a class="nav__link" href="#skills">Skills</a></li>
+          <li><a class="nav__link" href="#projects">Work</a></li>
+          <li><a class="nav__link" href="#journey">Journey</a></li>
+          <li><a class="nav__link" href="#contact">Contact</a></li>
+          <li>
+            <a class="nav__link nav__link--external" href="https://github.com/okopistephen1-spec" target="_blank" rel="noopener noreferrer">
+              GitHub<span class="nav__ext" aria-hidden="true">↗</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="header__actions">
+        <a class="btn btn--primary btn--sm" href="#contact">
+          Let's talk
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+        </a>
+        <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-menu" data-menu-toggle>
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <noscript>
+    <nav class="nojs-nav" aria-label="Sections">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Work</a>
+      <a href="#journey">Journey</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </noscript>
+
+  <!-- ============ Mobile menu ============ -->
+  <div class="menu" id="site-menu" data-menu role="dialog" aria-modal="true" aria-label="Site menu" tabindex="-1" aria-hidden="true" inert>
+    <div class="shell menu__inner">
+      <nav aria-label="Mobile">
+        <ul class="menu__list">
+          <li><a class="menu__link" href="#about"><span>01</span>About</a></li>
+          <li><a class="menu__link" href="#skills"><span>02</span>Skills</a></li>
+          <li><a class="menu__link" href="#projects"><span>03</span>Work</a></li>
+          <li><a class="menu__link" href="#journey"><span>04</span>Journey</a></li>
+          <li><a class="menu__link" href="#contact"><span>05</span>Contact</a></li>
+        </ul>
+      </nav>
+      <div class="menu__footer">
+        <a class="menu__email" href="mailto:okopistephen1@gmail.com">okopistephen1@gmail.com</a>
+        <ul class="menu__socials" aria-label="Social links">
+          <li><a href="https://github.com/okopistephen1-spec" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/your-profile" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <main id="main">
+    <!-- ============ Hero ============ -->
+    <section class="hero" id="top">
+      <div class="hero__glow" aria-hidden="true"></div>
+      <div class="shell hero__inner">
+        <div class="hero__top reveal">
+          <p class="eyebrow">Portfolio — <span data-year>2026</span></p>
+          <p class="status"><span class="status__dot" aria-hidden="true"></span>Open to opportunities</p>
+        </div>
+
+        <h1 class="hero__title reveal" style="--delay:80ms">
+          <span class="hero__name">Stephen<span class="hero__star" aria-hidden="true">*</span></span>
+        </h1>
+
+        <div class="hero__body">
+          <div class="hero__intro reveal" style="--delay:160ms">
+            <p class="hero__tagline">builds <em>thoughtful</em> things<br />for the web.</p>
+            <p class="hero__lead">
+              I'm a developer who turns ideas into clear, useful software — from document
+              tools to authentication systems — with care for the details and the people
+              using them.
+            </p>
+            <div class="hero__actions">
+              <a class="btn btn--primary" href="#projects">
+                Explore my work
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+              </a>
+              <a class="btn btn--ghost" href="#contact">
+                Get in touch
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg>
+              </a>
+              <a class="btn btn--ghost" href="https://github.com/okopistephen1-spec" target="_blank" rel="noopener noreferrer">
+                GitHub
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <!-- EDIT: replace the placeholder details in this card. -->
+          <aside class="profile reveal" style="--delay:240ms" aria-label="Profile at a glance">
+            <div class="profile__head">
+              <span class="mono">Profile / 01</span>
+              <span class="profile__badge"><span class="status__dot" aria-hidden="true"></span>Open to work</span>
+            </div>
+            <div class="profile__portrait">
+              <img class="profile__photo" src="images/profile.jpg" alt="Portrait of Stephen" width="760" height="400" loading="lazy" decoding="async" />
+              <span class="profile__ring" aria-hidden="true"></span>
+              <span class="profile__initial" aria-hidden="true">S</span>
+              <span class="profile__caption">Portfolio — <span data-year>2026</span></span>
+            </div>
+            <dl class="profile__meta">
+              <div><dt>Based in</dt><dd>Otukpo, Benue state</dd></div>
+              <!-- <div><dt>Focus</dt><dd>Web development</dd></div> -->
+              <!-- <div><dt>Stack</dt><dd>Python · Flask · JS · CSS · HTML</dd></div> -->
+              <div><dt>Status</dt><dd>Open to opportunities</dd></div>
+            </dl>
+          </aside>
+        </div>
+
+        <div class="hero__foot reveal" style="--delay:320ms">
+          <a class="scroll-cue" href="#about">
+            <span class="scroll-cue__line" aria-hidden="true"></span>
+            Scroll to explore
+          </a>
+          <p class="hero__note mono">Python · Flask · JavaScript</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Marquee ============ -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <div class="marquee__group">
+          <span>Python</span><span class="marquee__dot">•</span>
+          <span>Flask</span><span class="marquee__dot">•</span>
+          <span>JavaScript</span><span class="marquee__dot">•</span>
+          <span>HTML5</span><span class="marquee__dot">•</span>
+          <span>CSS3</span><span class="marquee__dot">•</span>
+          <span>REST APIs</span><span class="marquee__dot">•</span>
+          <span>Git</span><span class="marquee__dot">•</span>
+          <span>Responsive design</span><span class="marquee__dot">•</span>
+        </div>
+        <div class="marquee__group">
+          <span>Python</span><span class="marquee__dot">•</span>
+          <span>Flask</span><span class="marquee__dot">•</span>
+          <span>JavaScript</span><span class="marquee__dot">•</span>
+          <span>HTML5</span><span class="marquee__dot">•</span>
+          <span>CSS3</span><span class="marquee__dot">•</span>
+          <span>REST APIs</span><span class="marquee__dot">•</span>
+          <span>Git</span><span class="marquee__dot">•</span>
+          <span>Responsive design</span><span class="marquee__dot">•</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ============ About ============ -->
+    <section class="section" id="about">
+      <div class="shell">
+        <div class="section-head reveal">
+          <p class="eyebrow"><span>01</span> About</p>
+          <h2 class="section-title">A developer with an eye for the <em>details</em>.</h2>
+        </div>
+
+        <div class="about">
+          <div class="about__body reveal">
+            <p class="about__lead">I like the moment an idea becomes something you can actually use.</p>
+            <p>
+              I'm Stephen, a developer who builds with Python, Flask and JavaScript. I care
+              about the things that make software feel calm: clear structure, honest
+              interfaces, and code that is easy to come back to.
+            </p>
+            <p>
+              Most of what I build starts as a small, practical problem — a document that
+              needs converting, a sign-in flow that should be simpler, a community that
+              needs a better place online. I'm still early in my journey, and I use every
+              project to get a little better than the last.
+            </p>
+            <div class="about__signature">
+              <span class="about__sig">Stephen</span>
+              <span class="mono">Developer &amp; builder</span>
+            </div>
+          </div>
+
+          <aside class="principles reveal" style="--delay:120ms" aria-label="How I work">
+            <p class="principles__label">How I work</p>
+            <ol>
+              <li class="principle">
+                <span class="principle__num">01</span>
+                <div>
+                  <h3>Clarity</h3>
+                  <p>If it needs explaining twice, the design isn't finished.</p>
+                </div>
+              </li>
+              <li class="principle">
+                <span class="principle__num">02</span>
+                <div>
+                  <h3>Craft</h3>
+                  <p>Small details — spacing, type, motion — carry the experience.</p>
+                </div>
+              </li>
+              <li class="principle">
+                <span class="principle__num">03</span>
+                <div>
+                  <h3>Curiosity</h3>
+                  <p>Every project is a reason to learn something new.</p>
+                </div>
+              </li>
+            </ol>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Skills ============ -->
+    <section class="section section--paper" id="skills">
+      <div class="shell">
+        <div class="section-head reveal">
+          <p class="eyebrow"><span>02</span> Skills</p>
+          <h2 class="section-title">The tools I reach for.</h2>
+          <p class="section-head__note">
+            A practical toolkit — and one I'm still adding to. These are the technologies
+            I use to take an idea from first sketch to something that works.
+          </p>
+        </div>
+
+        <div class="skills">
+          <article class="skill reveal">
+            <div class="skill__top">
+              <span class="skill__index">01</span>
+              <span class="skill__mark" aria-hidden="true">↗</span>
+            </div>
+            <h3>Frontend</h3>
+            <p>Interfaces built with semantic HTML, modern CSS and plain JavaScript — responsive, accessible and quick to load.</p>
+            <ul class="chips" aria-label="Frontend technologies">
+              <li class="chip">HTML5</li>
+              <li class="chip">CSS3</li>
+              <li class="chip">JavaScript (ES6+)</li>
+              <li class="chip">Responsive design</li>
+              <li class="chip">Accessibility</li>
+            </ul>
+          </article>
+
+          <article class="skill reveal" style="--delay:100ms">
+            <div class="skill__top">
+              <span class="skill__index">02</span>
+              <span class="skill__mark" aria-hidden="true">↗</span>
+            </div>
+            <h3>Backend</h3>
+            <p>Server-side logic and authentication with Python and Flask, from routing and templates to secure sign-in flows.</p>
+            <ul class="chips" aria-label="Backend technologies">
+              <li class="chip">Python</li>
+              <li class="chip">Flask</li>
+              <li class="chip">REST APIs</li>
+              <li class="chip">Google OAuth</li>
+              <li class="chip">Jinja templates</li>
+            </ul>
+          </article>
+
+          <article class="skill reveal" style="--delay:200ms">
+            <div class="skill__top">
+              <span class="skill__index">03</span>
+              <span class="skill__mark" aria-hidden="true">↗</span>
+            </div>
+            <h3>Tools &amp; workflow</h3>
+            <p>The everyday habits and tools behind the work — version control, debugging and a clean, organised project setup.</p>
+            <ul class="chips" aria-label="Tools and workflow">
+              <li class="chip">Git</li>
+              <li class="chip">GitHub</li>
+              <li class="chip">VS Code</li>
+              <li class="chip">Command line</li>
+              <li class="chip">Debugging</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Projects ============ -->
+    <section class="section" id="projects">
+      <div class="shell">
+        <div class="section-head reveal">
+          <p class="eyebrow"><span>03</span> Selected work</p>
+          <h2 class="section-title">Things I've built,<br /><em>start to finish</em>.</h2>
+          <p class="section-head__note">
+            A few projects, each built around a real problem. Every one taught me
+            something the last one couldn't.
+          </p>
+        </div>
+
+        <div class="projects__grid">
+          <!-- Featured project -->
+          <article class="project project--featured reveal">
+            <div class="poster poster--docx" aria-hidden="true">
+              <div class="poster__art">
+                <div class="docx-stack">
+                  <span class="docx-sheet docx-sheet--back"></span>
+                  <span class="docx-sheet docx-sheet--mid"></span>
+                  <span class="docx-sheet docx-sheet--front"></span>
+                  <span class="docx-badge">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg>
+                  </span>
+                </div>
+              </div>
+              <div class="poster__meta"><span>01 — Document tool</span><span>Conversion</span></div>
+            </div>
+            <div class="project__body">
+              <div class="project__heading">
+                <span class="project__index">01 / Featured</span>
+                <h3 class="project__title">DOCX Converter</h3>
+              </div>
+              <div class="project__details">
+                <p class="project__desc">
+                  A document conversion application focused on turning DOCX files into the
+                  format you need — with a simple interface that keeps the process out of
+                  the way.
+                </p>
+                <ul class="tags" aria-label="Project focus">
+                  <li class="tag">Document processing</li>
+                  <li class="tag">File conversion</li>
+                  <li class="tag">Web app</li>
+                </ul>
+                <!-- DOCX Converter: View Project -> live demo, GitHub -> actual repo -->
+                  <div class="project__actions">
+                    <a class="project__link" href="https://your-docx-converter-frontend.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="View DOCX Converter live demo">
+                      View project
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+                    </a>
+                    <a class="project__github" href="https://github.com/okopistephen1-spec/Your-Docx-Converter" target="_blank" rel="noopener noreferrer" aria-label="Stephen's Docx Converter on GitHub">
+                      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.89 1.53 2.34 1.09 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.5 9.5 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.69-4.57 4.94.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/></svg>
+                      <span>GitHub</span>
+                    </a>
+                  </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Church website -->
+          <article class="project reveal" style="--delay:100ms">
+            <div class="poster poster--church" aria-hidden="true">
+              <div class="poster__art">
+                <div class="church-art">
+                  <span class="arch arch--1"></span>
+                  <span class="arch arch--2"></span>
+                  <span class="arch arch--3"></span>
+                  <span class="church-cross"></span>
+                  <span class="church-sun"></span>
+                </div>
+              </div>
+              <div class="poster__meta"><span>02 — Web platform</span><span>Flask</span></div>
+            </div>
+            <div class="project__body">
+              <div class="project__heading">
+                <span class="project__index">02</span>
+                <h3 class="project__title">Immanuel Methodist Church</h3>
+              </div>
+              <div class="project__details">
+                <p class="project__desc">
+                  A church website built with Flask, giving the congregation a clear,
+                  welcoming home online — simple to navigate and easy to keep up to date.
+                </p>
+                <ul class="tags" aria-label="Technologies used">
+                  <li class="tag">Python</li>
+                  <li class="tag">Flask</li>
+                  <li class="tag">Responsive</li>
+                  <li class="tag">HTML / CSS</li>
+                </ul>
+                <div class="project__actions">
+                  <span class="project__link" aria-label="Coming Soon">
+                    Coming Soon
+                  </span>
+                  <a class="project__github" href="https://github.com/okopistephen1-spec" target="_blank" rel="noopener noreferrer" aria-label="Stephen on GitHub">
+                    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.89 1.53 2.34 1.09 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.5 9.5 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.69-4.57 4.94.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/></svg>
+                    <span>GitHub</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Authentication system -->
+          <article class="project reveal" style="--delay:200ms">
+            <div class="poster poster--auth" aria-hidden="true">
+              <div class="poster__art">
+                <div class="auth-art">
+                  <span class="auth-ring auth-ring--1"></span>
+                  <span class="auth-ring auth-ring--2"></span>
+                  <span class="auth-ring auth-ring--3"></span>
+                  <span class="auth-ring auth-ring--accent"></span>
+                  <span class="auth-lock">
+                    <span class="auth-keyhole"></span>
+                  </span>
+                </div>
+              </div>
+              <div class="poster__meta"><span>03 — Authentication</span><span>OAuth 2.0</span></div>
+            </div>
+            <div class="project__body">
+              <div class="project__heading">
+                <span class="project__index">03</span>
+                <h3 class="project__title">Google Authentication System</h3>
+              </div>
+              <div class="project__details">
+                <p class="project__desc">
+                  A sign-in system built with Python and Flask that uses Google
+                  authentication, letting users access an application securely without
+                  another password to remember.
+                </p>
+                <ul class="tags" aria-label="Technologies used">
+                  <li class="tag">Python</li>
+                  <li class="tag">Flask</li>
+                  <li class="tag">Google OAuth</li>
+                  <li class="tag">Security</li>
+                </ul>
+                <div class="project__actions">
+                  <span class="project__link" aria-label="Coming Soon">
+                    Coming Soon
+                  </span>
+                  <a class="project__github" href="https://github.com/okopistephen1-spec" target="_blank" rel="noopener noreferrer" aria-label="Stephen on GitHub">
+                    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.89 1.53 2.34 1.09 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.5 9.5 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.69-4.57 4.94.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/></svg>
+                    <span>GitHub</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Journey ============ -->
+    <section class="section section--paper" id="journey">
+      <div class="shell">
+        <div class="section-head reveal">
+          <p class="eyebrow"><span>04</span> Journey</p>
+          <h2 class="section-title">Still <em>learning</em>,<br />always building.</h2>
+          <p class="section-head__note">
+            A few of the steps that brought me here — and the direction I'm heading next.
+          </p>
+        </div>
+
+        <!-- EDIT: replace the placeholder years and details with your own milestones. -->
+        <ol class="timeline">
+          <li class="timeline__item reveal">
+            <p class="timeline__year">20XX</p>
+            <div class="timeline__node" aria-hidden="true"></div>
+            <div class="timeline__content">
+              <h3>First lines of code</h3>
+              <p>
+                Started with HTML and CSS, learning how structure and style come together
+                to make a page feel right — then adding JavaScript to bring it to life.
+              </p>
+            </div>
+          </li>
+          <li class="timeline__item reveal" style="--delay:100ms">
+            <p class="timeline__year">20XX</p>
+            <div class="timeline__node" aria-hidden="true"></div>
+            <div class="timeline__content">
+              <h3>Into the backend</h3>
+              <p>
+                Moved into Python and Flask, building full applications and learning how
+                the front end, the server and the data all connect.
+              </p>
+            </div>
+          </li>
+          <li class="timeline__item reveal" style="--delay:200ms">
+            <p class="timeline__year">Now</p>
+            <div class="timeline__node" aria-hidden="true"></div>
+            <div class="timeline__content">
+              <h3>Building &amp; refining</h3>
+              <p>
+                Focused on writing cleaner code, designing better interfaces and turning
+                ideas into working products — one project at a time.
+              </p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ Contact ============ -->
+    <section class="contact" id="contact">
+      <div class="contact__glow" aria-hidden="true"></div>
+      <div class="shell contact__inner">
+        <div class="section-head section-head--dark reveal">
+          <p class="eyebrow"><span>05</span> Contact</p>
+          <h2 class="section-title">Have something in mind?<br /><em>Let's build it well.</em></h2>
+        </div>
+
+        <div class="contact__body">
+          <div class="contact__main reveal">
+            <p class="contact__lead">
+              I'm open to opportunities, collaborations and interesting problems. The
+              fastest way to reach me is email — I'll get back to you as soon as I can.
+            </p>
+            <div class="contact__actions">
+              <a class="contact__email" href="mailto:okopistephen1@gmail.com">okopistephen1@gmail.com</a>
+              <button class="copy-btn" type="button" data-copy-email="okopistephen1@gmail.com">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg>
+                <span>Copy email</span>
+              </button>
+            </div>
+          </div>
+
+          <aside class="contact__aside reveal" style="--delay:120ms">
+            <p class="mono contact__label">Elsewhere</p>
+            <ul class="socials">
+              <li>
+                <a href="https://github.com/okopistephen1-spec" target="_blank" rel="noopener noreferrer">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.89 1.53 2.34 1.09 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.5 9.5 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.69-4.57 4.94.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/></svg>
+                  GitHub
+                </a>
+              </li>
+              <li>
+                <a href="https://www.linkedin.com/in/your-profile" target="_blank" rel="noopener noreferrer">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 9v9M6.5 5.5v.01M10.5 18v-5a3 3 0 0 1 6 0v5M10.5 9v9"/></svg>
+                  LinkedIn
+                </a>
+              </li>
+              <li>
+                <a href="mailto:okopistephen1@gmail.com">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+                  Email
+                </a>
+              </li>
+            </ul>
+            <p class="contact__status"><span class="status__dot" aria-hidden="true"></span>Available for new work</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ Footer ============ -->
+  <footer class="footer">
+    <div class="shell">
+      <p class="footer__word" aria-hidden="true">Stephen</p>
+      <div class="footer__inner">
+        <a class="brand brand--footer" href="#top" aria-label="Back to top">
+          <span class="brand__mark" aria-hidden="true">S</span>
+          <span class="brand__text">Stephen<span class="brand__dot">.</span></span>
+        </a>
+        <nav class="footer__nav" aria-label="Footer">
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Work</a>
+          <a href="#journey">Journey</a>
+          <a href="#contact">Contact</a>
+          <a href="https://github.com/okopistephen1-spec" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="mailto:okopistephen1@gmail.com">Email</a>
+        </nav>
+        <p class="footer__note">© <span data-year>2026</span> Stephen. Built with HTML, CSS &amp; JavaScript.</p>
+        <a class="footer__top" href="#top">
+          Back to top
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" role="status" aria-live="polite" data-toast></div>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
