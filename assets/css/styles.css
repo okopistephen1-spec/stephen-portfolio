@@ -803,7 +803,7 @@ html.no-js .hero {
   position: relative;
   display: grid;
   place-items: center;
-  width: min(56%, 200px);
+  width: min(80%, 400px);
   justify-self: center;
   overflow: hidden;
   border: 0;
@@ -818,8 +818,8 @@ html.no-js .hero {
   z-index: 1;
   width: 100%;
   height: 100%;
-  object-fit: cover;
-  /* Fill the rectangular portrait frame; adjust centering for the photo. */
+  object-fit: contain;
+  /* Ensure the entire face is visible within the rectangular frame. */
   object-position: center;
 }
 
