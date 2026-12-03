@@ -763,7 +763,7 @@ html.no-js .hero {
 /* Profile card */
 .profile {
   width: 100%;
-  max-width: 380px;
+  max-width: 480px;
   justify-self: end;
   /* Lift the card so its top edge sits closer to the hero name. */
   margin-top: clamp(-5.5rem, -5vw, -2.75rem);
@@ -803,7 +803,7 @@ html.no-js .hero {
   position: relative;
   display: grid;
   place-items: center;
-  width: min(80%, 400px);
+  width: min(90%, 480px);
   justify-self: center;
   overflow: hidden;
   border: 0;
